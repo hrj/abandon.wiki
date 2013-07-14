@@ -1,4 +1,4 @@
-Imagine a syntax this:
+Imagine a syntax like this:
 
 ```
 def gx = 30
@@ -10,7 +10,7 @@ def gx = 30
 }
 ```
 In the above, there are three scopes being defined:
-  * First is the global scope. In this scope gx is being defined. It will be visible throughout the scope of the application.
+  * First is the global scope. In this scope `gx` is being defined. It will be visible throughout the scope of the application.
   * The second level scope is the one defined by the outermost braces `{` and `}`. In this scope `x` is being defined and it will be visible only it this scope and nested scopes. However it will not be visible in the global scope.
   * The third level scope is defined by the innermost braces. In this `y` is being defined and accesses `x` in its definition.
 
