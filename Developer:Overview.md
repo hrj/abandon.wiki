@@ -7,6 +7,7 @@
 
 ### sbt project structure
 The top level project is comprised of three sub-projects:
+
 1. `base`
 2. `cli`
 3. `gui`
