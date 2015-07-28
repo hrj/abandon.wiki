@@ -1,6 +1,7 @@
 ### Prior reading
 * Scala
-* [AST](https://en.wikipedia.org/wiki/Abstract_syntax_tree)
+* sbt (Scala Build Tool)
+* [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) (AST)
 * Parser combinators
 * Accounting basics
 
