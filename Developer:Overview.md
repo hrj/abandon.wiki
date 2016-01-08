@@ -17,7 +17,7 @@ The top level project is comprised of three sub-projects:
 There are three main functionalities that the base module provides:
 
 * Parsing (convert string into an AST)
-* Processing (accept AST as input and then balance the accounts)
+* Processing (accept AST as input and then balance the transactions)
 * Reporting (take the output of Processing and create reports)
 
 To run unit tests in the `base` module, you can run the following sbt task: `base/test`
