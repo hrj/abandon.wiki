@@ -14,7 +14,13 @@ The top level project is comprised of three sub-projects:
 
 `base` contains the main code where all processing is done. The `cli` and `gui` provide the respective frontends, and they depend on `base`.
 
-To run unit tests, you can run the following sbt task: `base/test`
+There are three main functionalities that the base module provides:
+
+* Parsing (convert string into an AST)
+* Processing (accept AST as input and then balance the accounts)
+* Reporting (take the output of Processing and create reports)
+
+To run unit tests in the `base` module, you can run the following sbt task: `base/test`
 
 ### Frontend code flow
 The frontend ensures that the following are done in order:
